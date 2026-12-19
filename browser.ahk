@@ -8,6 +8,7 @@ GroupAdd "Browsers", "ahk_exe brave.exe"
 #HotIf WinActive("ahk_group Browsers")
 !t::Send "^t"        ; new tab
 !w::Send "^w"        ; close tab
+!s::Send "^l"        ; select search
 !1::Send "^1"        ; tab 1
 !2::Send "^2"
 !3::Send "^3"
